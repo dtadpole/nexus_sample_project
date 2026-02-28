@@ -1,0 +1,12 @@
+[project]
+name = "snake-game"
+version = "0.1.0"
+description = "Terminal-based snake game using curses"
+requires-python = ">=3.10"
+
+[project.scripts]
+snake-game = "snake_game.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
